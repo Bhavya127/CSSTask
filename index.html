@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .top-image {
+            clip-path: polygon(0 0, 50% 0, 50% 100%, 0 100%);
+        }
+
+        .bottom-image {
+            clip-path: polygon(50% 0, 100% 0, 100% 100%, 50% 100%);
+        }
+    </style>
+  </head>
+  <body>
+    <nav
+      class="flex items-center justify-between px-6 py-6 max-w-[1200px] mx-auto"
+    >
+      <img src="./images/Group 1.png" alt="Logo" class="w-[180px]" />
+      <div class="hidden md:flex items-center gap-6">
+        <a href="#" class="font-semibold text-[#333] hover:text-[#3783CA]"
+          >Products</a
+        >
+        <a href="#" class="font-semibold text-[#333] hover:text-[#3783CA]"
+          >Services</a
+        >
+        <a href="#" class="font-semibold text-[#333] hover:text-[#3783CA]"
+          >Clinical Data</a
+        >
+        <a href="#" class="font-semibold text-[#333] hover:text-[#3783CA]"
+          >Resource Library</a
+        >
+        <a href="#" class="font-semibold text-[#333] hover:text-[#3783CA]"
+          >Partners</a
+        >
+        <a href="#" class="font-semibold text-[#333] hover:text-[#3783CA]"
+          >About</a
+        >
+        <a href="#" class="font-semibold text-[#333] hover:text-[#3783CA]"
+          >News</a
+        >
+      </div>
+      <button class="p-3 bg-[#3783CA] text-white font-bold rounded-full">
+        Contact Us
+      </button>
+
+      <img
+        src="./images/Navbar.svg"
+        alt="hamburger"
+        class="w-8 h-8 md:hidden"
+      />
+    </nav>
+    <section
+      class="flex flex-col md:flex-row md:mt-[112px] items-start max-w-[1200px] mx-auto px-6 relative"
+    >
+      <!-- Left Content -->
+      <div class="text-center md:text-left z-20">
+        <h1 class="text-[34px] md:text-[72px] leading-snug">
+          A New Era in <br /><strong>Interventional <br />Imaging</strong>
+        </h1>
+        <p class="text-[18px] md:text-[28px] text-[#3783CA] font-semibold mt-4">
+          Reduce Dose up to 84%*
+        </p>
+        <div
+          class="flex flex-col md:flex-row items-center md:items-start gap-4 mt-6"
+        >
+          <div class="flex items-center gap-2">
+            <button
+              class="bg-[#3783CA] text-white p-3 rounded-full w-[154px] md:w-[192px] font-bold"
+            >
+              Learn More
+            </button>
+            <a
+              href="#"
+              class="flex items-center gap-2 font-bold text-[#3783CA] mt-2 md:mt-0"
+            >
+              Watch Video <img src="./images/Group.svg" alt="play" />
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="relative mt-6 md:mt-0 md:-ml-20 flex justify-center md:justify-start w-full"
+      >
+        <img
+          src="./images/Soteria CV 2.png"
+          alt="Soteria CV"
+          class="object-cover rounded-bl-[100px] w-full max-w-[375px] md:max-w-none md:w-[947px] z-10"
+        />
+      </div>
+    </section>
+
+    <section class="relative w-full max-w-[375px] mx-auto md:max-w-full">
+      <img
+        src="./images/AdobeStock_483687768 1.png"
+        alt="adobe"
+        class="w-full h-auto object-cover md:w-full md:h-[518px]"
+      />
+      <div class="absolute inset-0 bg-[#3783CA] bg-opacity-85"></div>
+      <div
+        class="absolute inset-0 flex flex-col items-center justify-center text-center px-[15px] py-[27px]"
+      >
+        <p class="text-white text-[32px] w-">
+          Welcome to a<br />
+          <strong> Transformation in Interventional Imaging</strong>
+        </p>
+        <p class="text-white md:w-[983px] md:font-[20px]">
+          Omega Medical Imaging is pioneering a groundbreaking leap with AI
+          Image-Guided Interventional Systems. Our technology promises to
+          redefine what you expect from imaging in cardiology and
+          gastroenterology.
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-0">
+      <div
+        class="bg-[#EBF6FF] rounded-tr-[100px] h-[665px] relative pt-[111px]"
+      >
+        <h1 class="text-center font-bold text-[32px]">
+          Reducing Radiation Exposure
+        </h1>
+        <div class="text-center text-[16px] p-[13px] mt-4">
+          Our AI systems herald a new standard, transcending traditional imaging
+          limits, <br />reducing radiation exposure by up to 84%*.<br /><br />
+          This innovation is not just an upgrade; it's a complete overhaul of
+          safety standards,<br />
+          ensuring you and your patients are exposed to significantly less risk.
+        </div>
+      </div>
+
+      <!-- Images container -->
+      <div class="relative -mt-32 flex flex-col items-center gap-5 mb-[63px]">
+        <img class="rounded-2xl" src="/images/AdobeStock_447506226 1.png" />
+        <img class="rounded-xl" src="/images/AdobeStock_447506165 1.png" />
+      </div>
+    </section>
+
+
+      <section>
+        <div class="relative h-96 h-[270px] overflow-hidden shadow-2xl">
+            <div class="absolute inset-0 top-image">
+                <img src="./images/51212454d12d599577d82800858fa0bac2ff027e.png" alt="Top Image" class="w-full h-full object-cover"/>
+            </div>
+            <div class="absolute inset-0 bottom-image">
+                <img src="./images/6f8088ce36c886913d7c1f4da4b8588e8f33ab7c.png" alt="Bottom Image" class="w-full h-full object-cover"/>
+            </div>
+        </section>
+
+    
+    <section >
+        <div class="flex flex-col md:flex-row-reverse">
+      <div>
+        <img src="/images/photos (46) 1.png" />
+      </div>
+      <div class="bg-[#003366] text-white">
+        <h1 class="p-[20px] text-[28px]">TruBlock™ & Clear <br />Vision</h1>
+        <p class="p-[20px] text-[16px]"
+          >Experience the precision of our TruBlock™ technology, which
+          concentrates on the region of interest while safeguarding surrounding
+          anatomy. <br/><br>Coupled with our advanced image processing, you receive
+          crystal-clear images in both cine and fluoro modes, facilitating
+          better diagnosis and treatment.</span
+        >
+      </div>
+      </div>
+    </section>
+
+
+   <section class="text-center px-[20px] py-[40px] ">
+  <img src="./images/EView 2.png" alt="AI Integration" class="mx-auto mb-6" />
+  
+  <div class="text-[32px] mb-4">
+    SeamLess Integration:<br />
+    <strong>AI-Powered Precision</strong>
+  </div>
+
+  <p class="text-[16px] mb-6">
+    Our AI technology doesn't just reduce radiation; it enhances your workflow. 
+    It intuitively detects your region of interest, adjusting seamlessly without interrupting your critical work.<br /><br />
+    This integration means you can focus on what matters most – Patient Care
+  </p>
+
+  <button
+    class="bg-[#3783CA] rounded-full py-[12px] px-[36px] text-white font-semibold mx-auto block"
+  >
+    Learn More
+  </button>
+</section>
+
+
+   <section class="bg-[#EBF6FF] relative text-center py-[40px]">
+  <div class="font-bold text-[32px]">
+    Setting New <br />Care Standards
+  </div>
+  <p>
+    How much does AI-Imaging with FluoroShield™ reduce radiation exposure? <br />
+    Include table
+  </p>
+
+  <div class="relative inline-block">
+    <img
+      src="./images/Omega-Graphic-updated 1.png"
+      alt="Care Standards"
+      class="w-full h-auto rounded-lg"
+    />
+    <div class="absolute inset-0 bg-[#EBF6FF] opacity-60 mix-blend-multiply rounded-lg"></div>
+  </div>
+</section>
+
+
+<section class="bg-[#3B85C6] text-center py-[54px] px-[24px]">
+  <div class="text-white text-[28px] mb-6">
+    We're not just developing technology; we're setting new care standards.  
+    Ready to learn more?
+  </div>
+
+  <button
+    class="bg-white rounded-full py-[12px] px-[24px] text-[#003366] text-[14px] font-bold w-[183px] h-[44px] mx-auto block"
+  >
+    Contact us Today
+  </button>
+</section>
+
+
+
+
+    <!-- Article  Section -->
+    <article class="p-3">
+        <h1 class="text-[32px] font-bold text-center mb-[35px] mt-[77px]">Latest Articles</h1>
+       
+        <div class="flex flex-col md:flex-row md:gap-[28px] md:px-[138px]">
+        <div class="flex flex-col ">
+              <a href="#" class="bg-[#EBF6FF] text-center py-[13px] text-[18px] mb-[24px]">Editorials</a>
+             <img  class = "mb-[22px]" src="images/Mask group (1).png"/>
+        <a href="#" class="text-[18px] mb-[22px]">Proven Radiation Reduction in <br/>Interventional Labs</a>
+        <a href="#" class="font-bold text-[#003366] mb-[48px]">View All Editorials News</a>
+    </div>
+
+            <div class="flex flex-col ">
+              <a href="#" class="bg-[#EBF6FF] text-center py-[13px] text-[18px] mb-[24px]">Events</a>
+             <img  class = "mb-[22px]" src="images/Mask group (2).png"/>
+        <a href="#" class="text-[18px] mb-[22px]">HITEC with Johns Hopkins (GI) Aug 24-25, 2023</a>
+        <a href="#" class="font-bold text-[#003366] mb-[48px]">View All Events News</a>
+    </div>
+
+             <div class="flex flex-col ">
+              <a href="#" class="bg-[#EBF6FF] text-center py-[13px] text-[18px] mb-[24px]">Press Release</a>
+             <img  class = "mb-[22px]" src="images/Mask group (3).png"/>
+        <a href="#" class="text-[18px] mb-[22px]">Omega Medical Imaging Launches New Brand Identity</a>
+        <a href="#" class="font-bold text-[#003366] mb-[48px]">View All Press Release News</a>
+    </div>
+</div>
+
+    </article>
+
+
+<!-- Footer Section -->
+   <footer class="relative">
+  <img
+    src="./images/image 11.png"
+    alt="Footer Mobile"
+    class="block md:hidden w-full"
+  />
+  <img
+    src="./images/image 9.png"
+    alt="Footer Desktop"
+    class="hidden md:block w-full"
+  />
+</footer>
+
+
+
+  </body>
+</html>
